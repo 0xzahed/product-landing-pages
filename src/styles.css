@@ -171,9 +171,6 @@
       radial-gradient(ellipse 700px 400px at 100% 20%, oklch(0.78 0.12 175 / 0.18), transparent 60%),
       radial-gradient(ellipse 800px 500px at 50% 110%, oklch(0.68 0.18 55 / 0.15), transparent 60%);
     background-attachment: fixed;
-    background-color: var(--color-background);
-    color: var(--color-foreground);
-    font-family: var(--font-sans);
   }
 
   h1, h2, h3, h4 {
