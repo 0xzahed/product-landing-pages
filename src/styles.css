@@ -141,6 +141,15 @@
   --sidebar-ring: oklch(0.551 0.027 264.364);
 }
 
+@theme inline {
+  --font-sans: "Hind Siliguri", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Baloo Da 2", "Hind Siliguri", cursive;
+  --color-espresso: var(--espresso);
+  --color-copper: var(--copper);
+  --color-gold: var(--gold);
+  --color-cream: var(--cream);
+}
+
 @layer base {
   * {
     border-color: var(--color-border);
@@ -149,5 +158,35 @@
   body {
     background-color: var(--color-background);
     color: var(--color-foreground);
+    font-family: var(--font-sans);
   }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    font-weight: 700;
+  }
+}
+
+@utility text-gradient-copper {
+  background: var(--gradient-copper);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+@utility bg-gradient-hero {
+  background-image: var(--gradient-hero);
+}
+
+@utility bg-gradient-copper {
+  background-image: var(--gradient-copper);
+}
+
+@utility shadow-warm {
+  box-shadow: var(--shadow-warm);
+}
+
+@utility shadow-soft {
+  box-shadow: var(--shadow-soft);
 }
