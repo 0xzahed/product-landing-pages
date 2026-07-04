@@ -72,7 +72,7 @@ function Index() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       {/* Announcement bar */}
-      <div className="bg-gradient-copper py-2 text-center text-sm font-semibold text-espresso">
+      <div className="bg-primary py-2 text-center text-sm font-semibold text-primary-foreground">
         🔥 ফ্রি ডেলিভারি — শুধু প্রথম ১০০ জনের জন্য!
       </div>
 
@@ -98,7 +98,7 @@ function Index() {
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <button
                 onClick={scrollToOrder}
-                className="rounded-full bg-gradient-copper px-8 py-4 text-base font-bold text-espresso shadow-warm transition-transform hover:scale-[1.03]"
+                className="rounded-full bg-primary px-8 py-4 text-base font-bold text-primary-foreground shadow-warm transition-transform hover:scale-[1.03]"
               >
                 🛒 ফ্রি ডেলিভারিতে এখনই কিনুন
               </button>
@@ -135,13 +135,13 @@ function Index() {
           </h2>
           <p className="mt-3 text-muted-foreground">রান্নাকে সহজ, স্বাস্থ্যকর ও ঝামেলামুক্ত করে তোলে</p>
         </div>
-        <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-2 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {benefits.map((b) => (
             <div
               key={b.title}
               className="group rounded-2xl border border-border bg-card p-6 shadow-soft transition-transform hover:-translate-y-1"
             >
-              <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-copper text-espresso">
+              <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-primary/15 text-primary">
                 <b.icon className="h-6 w-6" />
               </div>
               <h3 className="text-lg">{b.title}</h3>
@@ -199,7 +199,7 @@ function Index() {
             ✅ ৫,০০০+ পরিবার ইতিমধ্যে ব্যবহার করছেন
           </p>
         </div>
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid grid-cols-2 gap-6 md:grid-cols-3">
           {testimonials.map((t) => (
             <figure key={t.name} className="rounded-2xl border border-border bg-card p-6 shadow-soft">
               <div className="mb-3 flex gap-1 text-gold">
@@ -222,10 +222,10 @@ function Index() {
           <h2 className="mb-10 text-center text-2xl sm:text-3xl">
             🛒 কেন <span className="text-gradient-copper">Super Store</span> থেকেই কিনবেন?
           </h2>
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-2 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {trustPoints.map((p) => (
               <div key={p.title} className="flex gap-4 rounded-2xl bg-card p-5 shadow-soft">
-                <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-secondary text-secondary-foreground">
+                <div className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-primary/15 text-primary">
                   <p.icon className="h-5 w-5" />
                 </div>
                 <div>
@@ -249,7 +249,7 @@ function Index() {
           <p className="mt-3 text-cream/80">অফারটি আজকেই শেষ — ফ্রি ডেলিভারি শুধু প্রথম ১০০ জনের জন্য</p>
           <button
             onClick={scrollToOrder}
-            className="mt-8 rounded-full bg-gradient-copper px-10 py-4 text-base font-bold text-espresso shadow-warm transition-transform hover:scale-[1.03]"
+            className="mt-8 rounded-full bg-primary px-10 py-4 text-base font-bold text-primary-foreground shadow-warm transition-transform hover:scale-[1.03]"
           >
             অর্ডার করতে চাই
           </button>
@@ -372,7 +372,7 @@ function Index() {
                 </div>
                 <button
                   type="submit"
-                  className="mt-6 w-full rounded-full bg-gradient-copper py-4 text-base font-bold text-espresso shadow-warm transition-transform hover:scale-[1.02]"
+                  className="mt-6 w-full rounded-full bg-primary py-4 text-base font-bold text-primary-foreground shadow-warm transition-transform hover:scale-[1.02]"
                 >
                   অর্ডার কনফার্ম করুন — ৳{total.toLocaleString()}
                 </button>
