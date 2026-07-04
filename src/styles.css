@@ -202,3 +202,19 @@
 @utility shadow-soft {
   box-shadow: var(--shadow-soft);
 }
+
+@utility bg-gradient-jade {
+  background-image: var(--gradient-jade);
+}
+
+@utility shadow-glow {
+  box-shadow: var(--shadow-glow);
+}
+
+@utility text-gradient-jade {
+  background: var(--gradient-jade);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
