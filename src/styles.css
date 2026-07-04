@@ -154,6 +154,11 @@
   --color-copper: var(--copper);
   --color-gold: var(--gold);
   --color-cream: var(--cream);
+  --color-espresso: var(--espresso);
+  --color-copper: var(--copper);
+  --color-gold: var(--gold);
+  --color-cream: var(--cream);
+  --color-jade: var(--jade);
 }
 
 @layer base {
@@ -162,6 +167,14 @@
   }
 
   body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    background-image:
+      radial-gradient(ellipse 900px 500px at 10% -10%, oklch(0.86 0.14 92 / 0.35), transparent 60%),
+      radial-gradient(ellipse 700px 400px at 100% 20%, oklch(0.78 0.12 175 / 0.18), transparent 60%),
+      radial-gradient(ellipse 800px 500px at 50% 110%, oklch(0.68 0.18 55 / 0.15), transparent 60%);
+    background-attachment: fixed;
     background-color: var(--color-background);
     color: var(--color-foreground);
     font-family: var(--font-sans);
