@@ -84,7 +84,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
           "Kiam Essentials ডাই-কাস্ট ৯ পিস নন-স্টিক কুকিং সেট। কম তেলে স্বাস্থ্যকর রান্না, যেকোনো চুলায় ব্যবহারযোগ্য। অফার প্রাইস ৳৬,৩৫০, ১ বছরের রিপ্লেসমেন্ট গ্যারান্টি ও ক্যাশ অন ডেলিভারি।",
       },
       { name: "author", content: "Super Store" },
-      { property: "og:title", content: "Kiam ৯ পিস কুকিং সেট | মাত্র ৳৬,৩৫০" },
+      { property: "og:title", content: "Kiam ৯ পিস কুকিং সেট | মাত্র ৳৬,৩৫০ - ফ্রি ডেলিভারি" },
       {
         property: "og:description",
         content:
@@ -92,6 +92,12 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: "Kiam ৯ পিস কুকিং সেট | মাত্র ৳৬,৩৫০ - ফ্রি ডেলিভারি" },
+      { name: "description", content: "Kiam Essentials ডাই-কাস্ট ৯ পিস নন-স্টিক কুকিং সেট। কম তেলে স্বাস্থ্যকর রান্না, যেকোনো চুলায় ব্যবহারযোগ্য। অফার প্রাইস ৳৬,৩৫০, ১ বছরের রিপ্লেসমেন্ট গ্যারান্টি ও ক্যাশ অন ডেলিভারি।" },
+      { property: "og:description", content: "Kiam Essentials ডাই-কাস্ট ৯ পিস নন-স্টিক কুকিং সেট। কম তেলে স্বাস্থ্যকর রান্না, যেকোনো চুলায় ব্যবহারযোগ্য। অফার প্রাইস ৳৬,৩৫০, ১ বছরের রিপ্লেসমেন্ট গ্যারান্টি ও ক্যাশ অন ডেলিভারি।" },
+      { name: "twitter:description", content: "Kiam Essentials ডাই-কাস্ট ৯ পিস নন-স্টিক কুকিং সেট। কম তেলে স্বাস্থ্যকর রান্না, যেকোনো চুলায় ব্যবহারযোগ্য। অফার প্রাইস ৳৬,৩৫০, ১ বছরের রিপ্লেসমেন্ট গ্যারান্টি ও ক্যাশ অন ডেলিভারি।" },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/6028f441-b054-494f-b2f1-761dd08589c8/id-preview-5df03f78--be2efa73-b28d-4573-8e02-58b9ca66dce0.lovable.app-1783181292605.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/6028f441-b054-494f-b2f1-761dd08589c8/id-preview-5df03f78--be2efa73-b28d-4573-8e02-58b9ca66dce0.lovable.app-1783181292605.png" },
     ],
     links: [
       {
