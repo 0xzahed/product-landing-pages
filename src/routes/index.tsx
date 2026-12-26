@@ -31,27 +31,71 @@ export const Route = createFileRoute("/")({
 const UNIT_PRICE = 6350;
 
 const benefits = [
-  { icon: Flame, title: "যেকোনো চুলায় ব্যবহারযোগ্য", desc: "গ্যাস, ইনডাকশন সহ সব ধরনের চুলায় ব্যবহার করতে পারবেন।" },
-  { icon: HeartPulse, title: "স্বাস্থ্যকর জীবনযাপন", desc: "কম তেলেই সুস্বাদু রান্না, পরিবারের সবার জন্য স্বাস্থ্যকর খাবার।" },
-  { icon: Sparkles, title: "খাবার লেগে যায় না", desc: "নন-স্টিক মার্বেল কোটিং, খাবার পুড়ে বা লেগে যায় না।" },
+  {
+    icon: Flame,
+    title: "যেকোনো চুলায় ব্যবহারযোগ্য",
+    desc: "গ্যাস, ইনডাকশন সহ সব ধরনের চুলায় ব্যবহার করতে পারবেন।",
+  },
+  {
+    icon: HeartPulse,
+    title: "স্বাস্থ্যকর জীবনযাপন",
+    desc: "কম তেলেই সুস্বাদু রান্না, পরিবারের সবার জন্য স্বাস্থ্যকর খাবার।",
+  },
+  {
+    icon: Sparkles,
+    title: "খাবার লেগে যায় না",
+    desc: "নন-স্টিক মার্বেল কোটিং, খাবার পুড়ে বা লেগে যায় না।",
+  },
   { icon: Droplets, title: "পরিষ্কার করা সহজ", desc: "রান্নার পর পাত্র ধোয়ার কষ্ট অনেক কমে যায়।" },
-  { icon: Package, title: "এক সেটে সব প্রয়োজন", desc: "ভাজা, রান্না, স্যুপ, তরকারি—সবকিছুই সহজে করা যায়।" },
+  {
+    icon: Package,
+    title: "এক সেটে সব প্রয়োজন",
+    desc: "ভাজা, রান্না, স্যুপ, তরকারি—সবকিছুই সহজে করা যায়।",
+  },
   { icon: Fuel, title: "গ্যাস কম লাগে", desc: "হেভি বেড কাস্টিং অনেকক্ষণ তাপ ধরে রাখে, খরচ কমে।" },
 ];
 
 const trustPoints = [
-  { icon: Truck, title: "সারা বাংলাদেশে ক্যাশ অন ডেলিভারি", desc: "হাতে পাওয়ার পরেই টাকা দিন, আগে নয়।" },
-  { icon: BadgeCheck, title: "যা দেখছেন তাই পাচ্ছেন", desc: "প্রোডাক্ট চেক করেই আপনাকে ডেলিভারি করি।" },
+  {
+    icon: Truck,
+    title: "সারা বাংলাদেশে ক্যাশ অন ডেলিভারি",
+    desc: "হাতে পাওয়ার পরেই টাকা দিন, আগে নয়।",
+  },
+  {
+    icon: BadgeCheck,
+    title: "যা দেখছেন তাই পাচ্ছেন",
+    desc: "প্রোডাক্ট চেক করেই আপনাকে ডেলিভারি করি।",
+  },
   { icon: Wallet, title: "অগ্রিম পেমেন্ট লাগবে না", desc: "১০০% নিরাপদ শপিং এক্সপেরিয়েন্স।" },
-  { icon: Headphones, title: "বিশ্বস্ত কাস্টমার সাপোর্ট", desc: "যেকোনো প্রশ্নে আমাদের টিম সবসময় প্রস্তুত।" },
+  {
+    icon: Headphones,
+    title: "বিশ্বস্ত কাস্টমার সাপোর্ট",
+    desc: "যেকোনো প্রশ্নে আমাদের টিম সবসময় প্রস্তুত।",
+  },
   { icon: RefreshCcw, title: "সহজ রিটার্ন গ্যারান্টি", desc: "সমস্যা হলে ঝামেলাহীন এক্সচেঞ্জ / রিটার্ন।" },
-  { icon: ShieldCheck, title: "১ বছরের রিপ্লেসমেন্ট গ্যারান্টি", desc: "সম্পূর্ণ ফ্রিতে রিপ্লেসমেন্ট গ্যারান্টি পাচ্ছেন।" },
+  {
+    icon: ShieldCheck,
+    title: "১ বছরের রিপ্লেসমেন্ট গ্যারান্টি",
+    desc: "সম্পূর্ণ ফ্রিতে রিপ্লেসমেন্ট গ্যারান্টি পাচ্ছেন।",
+  },
 ];
 
 const testimonials = [
-  { name: "রুমানা আক্তার", city: "ঢাকা", text: "সেটটা হাতে পেয়ে খুব খুশি! রান্না লেগে যায় না, ধোয়াও সহজ। কম তেলে চমৎকার রান্না হয়।" },
-  { name: "সাদিয়া ইসলাম", city: "চট্টগ্রাম", text: "দাম হিসেবে কোয়ালিটি অসাধারণ। ৯ পিসে সংসারের সব রান্নার কাজ হয়ে যায়।" },
-  { name: "নুসরাত জাহান", city: "সিলেট", text: "ক্যাশ অন ডেলিভারিতে পেয়েছি, আগে টাকা দিতে হয়নি। প্যাকেজিং খুব সুন্দর ছিল।" },
+  {
+    name: "রুমানা আক্তার",
+    city: "ঢাকা",
+    text: "সেটটা হাতে পেয়ে খুব খুশি! রান্না লেগে যায় না, ধোয়াও সহজ। কম তেলে চমৎকার রান্না হয়।",
+  },
+  {
+    name: "সাদিয়া ইসলাম",
+    city: "চট্টগ্রাম",
+    text: "দাম হিসেবে কোয়ালিটি অসাধারণ। ৯ পিসে সংসারের সব রান্নার কাজ হয়ে যায়।",
+  },
+  {
+    name: "নুসরাত জাহান",
+    city: "সিলেট",
+    text: "ক্যাশ অন ডেলিভারিতে পেয়েছি, আগে টাকা দিতে হয়নি। প্যাকেজিং খুব সুন্দর ছিল।",
+  },
 ];
 
 function Index() {
@@ -66,7 +110,10 @@ function Index() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
-    setTimeout(() => document.getElementById("thankyou")?.scrollIntoView({ behavior: "smooth" }), 50);
+    setTimeout(
+      () => document.getElementById("thankyou")?.scrollIntoView({ behavior: "smooth" }),
+      50,
+    );
   };
 
   return (
@@ -87,13 +134,12 @@ function Index() {
             </p>
             <Countdown hours={23} />
             <h1 className="mt-7 text-3xl leading-tight sm:text-4xl md:text-5xl">
-              ইতিহাসের সবচেয়ে বড়{" "}
-              <span className="text-gradient-copper">৯ পিস কুকিং সেট!</span>
+              ইতিহাসের সবচেয়ে বড় <span className="text-gradient-copper">৯ পিস কুকিং সেট!</span>
             </h1>
             <p className="mt-4 max-w-lg text-base text-cream/80 sm:text-lg">
-              একটা কুকিং সেটের মাধ্যমে রান্নার সব টেনশন দূর করুন। আলাদা কিনলে ৮,৫০০+,
-              এখন পাচ্ছেন মাত্র <span className="font-bold text-gold">৳৬,৩৫০</span> টাকায়।
-              সাথে ১ বছরের রিপ্লেসমেন্ট গ্যারান্টি একদম ফ্রি!
+              একটা কুকিং সেটের মাধ্যমে রান্নার সব টেনশন দূর করুন। আলাদা কিনলে ৮,৫০০+, এখন পাচ্ছেন মাত্র{" "}
+              <span className="font-bold text-gold">৳৬,৩৫০</span> টাকায়। সাথে ১ বছরের রিপ্লেসমেন্ট
+              গ্যারান্টি একদম ফ্রি!
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <button
@@ -104,9 +150,15 @@ function Index() {
               </button>
             </div>
             <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-cream/80">
-              <span className="flex items-center gap-2"><Truck className="h-4 w-4 text-gold" /> ফ্রি ডেলিভারি</span>
-              <span className="flex items-center gap-2"><Wallet className="h-4 w-4 text-gold" /> ক্যাশ অন ডেলিভারি</span>
-              <span className="flex items-center gap-2"><ShieldCheck className="h-4 w-4 text-gold" /> ১ বছর গ্যারান্টি</span>
+              <span className="flex items-center gap-2">
+                <Truck className="h-4 w-4 text-gold" /> ফ্রি ডেলিভারি
+              </span>
+              <span className="flex items-center gap-2">
+                <Wallet className="h-4 w-4 text-gold" /> ক্যাশ অন ডেলিভারি
+              </span>
+              <span className="flex items-center gap-2">
+                <ShieldCheck className="h-4 w-4 text-gold" /> ১ বছর গ্যারান্টি
+              </span>
             </div>
           </div>
           <div className="relative">
@@ -201,7 +253,10 @@ function Index() {
         </div>
         <div className="grid grid-cols-2 gap-6 md:grid-cols-3">
           {testimonials.map((t) => (
-            <figure key={t.name} className="rounded-2xl border border-border bg-card p-6 shadow-soft">
+            <figure
+              key={t.name}
+              className="rounded-2xl border border-border bg-card p-6 shadow-soft"
+            >
               <div className="mb-3 flex gap-1 text-gold">
                 {Array.from({ length: 5 }).map((_, i) => (
                   <Star key={i} className="h-4 w-4 fill-current" />
@@ -261,17 +316,25 @@ function Index() {
         <div className="mx-auto max-w-3xl px-5 py-16">
           <div className="mb-8 text-center">
             <h2 className="text-2xl sm:text-3xl">অর্ডার করতে নিচের ফর্মটি পূরণ করুন</h2>
-            <p className="mt-2 text-muted-foreground">অফারটি সীমিত সময়ের জন্য, শেষ হওয়ার আগেই অর্ডার করুন</p>
+            <p className="mt-2 text-muted-foreground">
+              অফারটি সীমিত সময়ের জন্য, শেষ হওয়ার আগেই অর্ডার করুন
+            </p>
           </div>
 
           {submitted ? (
-            <div id="thankyou" className="rounded-3xl border border-border bg-card p-10 text-center shadow-soft">
+            <div
+              id="thankyou"
+              className="rounded-3xl border border-border bg-card p-10 text-center shadow-soft"
+            >
               <CheckCircle2 className="mx-auto h-16 w-16 text-primary" />
               <h3 className="mt-4 text-2xl">ধন্যবাদ! আপনার অর্ডার গ্রহণ করা হয়েছে</h3>
               <p className="mt-3 text-muted-foreground">
-                আমাদের একজন প্রতিনিধি খুব শীঘ্রই কল করে অর্ডার কনফার্ম করবেন। পণ্য হাতে পেয়ে মূল্য পরিশোধ করুন।
+                আমাদের একজন প্রতিনিধি খুব শীঘ্রই কল করে অর্ডার কনফার্ম করবেন। পণ্য হাতে পেয়ে মূল্য পরিশোধ
+                করুন।
               </p>
-              <p className="mt-4 font-display text-xl font-bold text-primary">সর্বমোট: ৳{total.toLocaleString()}</p>
+              <p className="mt-4 font-display text-xl font-bold text-primary">
+                সর্বমোট: ৳{total.toLocaleString()}
+              </p>
             </div>
           ) : (
             <div className="grid gap-6 md:grid-cols-5">
@@ -325,7 +388,10 @@ function Index() {
               </div>
 
               {/* Form */}
-              <form onSubmit={handleSubmit} className="rounded-3xl border border-border bg-card p-6 shadow-soft md:col-span-3">
+              <form
+                onSubmit={handleSubmit}
+                className="rounded-3xl border border-border bg-card p-6 shadow-soft md:col-span-3"
+              >
                 <h3 className="mb-4 text-lg">আপনার ইনফরমেশন দিন</h3>
                 <div className="space-y-4">
                   <div>
